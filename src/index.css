@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+
+@layer utilities{
+    .bg-custom{
+        background-color: #222;
+    }
+}
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
